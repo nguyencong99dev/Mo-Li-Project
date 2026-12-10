@@ -15,7 +15,7 @@ EditorBuildSettings:
     path: Assets/Scenes/LoadingScene.unity
     guid: 6b5551b5a58ebb64fb7d96b49eea755b
   - enabled: 1
-    path: Assets/Scenes/Test.unity
+    path: Assets/Scenes/World.unity
     guid: 626afabf46f58724eb875ee4a2b636fd
   - enabled: 1
     path: Assets/Scenes/Combat.unity

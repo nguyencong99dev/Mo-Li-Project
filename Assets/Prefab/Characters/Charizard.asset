@@ -19,8 +19,16 @@ MonoBehaviour:
   HPPerLV: 50
   MPPerLV: 50
   SpeedPerLV: 10
+  ExpAward: 100
+  GoldAward: 60
+  ItemDropTable:
+  - item: {fileID: 11400000, guid: 1babdd50891f2d04cbf8e2739cb48872, type: 2}
+    dropRate: 1
+    minAmount: 1
+    maxAmount: 1
   Skills:
-  - skill_attack_001
-  - skill_restore_001
-  - skill_restore_002
-  AnimatorOverrideRef: {fileID: 22100000, guid: 230428217bdf1094ab831196ce605d9b, type: 2}
+  - {fileID: 11400000, guid: 3baa2edc735d62044b1edf5f71e6595a, type: 2}
+  - {fileID: 11400000, guid: c83e3b42f2824964c8c6b7b1a3f3d2d4, type: 2}
+  - {fileID: 11400000, guid: 81ebf8278bc76264f9da7a863dbd4f74, type: 2}
+  AnimatorOverrideRef: {fileID: 22100000, guid: 1539ccf2402db7b4195989b2e49fc37a, type: 2}
+  RuntimeAnimator: {fileID: 22100000, guid: 1539ccf2402db7b4195989b2e49fc37a, type: 2}

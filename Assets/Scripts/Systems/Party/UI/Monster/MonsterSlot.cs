@@ -14,7 +14,7 @@ public class MonsterSlot : MonoBehaviour
     [SerializeField] TextMeshProUGUI MPText;
     [SerializeField] GameObject AddObject;
     [SerializeField] GameObject InfoObject;
-    private MonsterStats _monsterStats = new();
+    private MonsterStats _monsterStats;
     public void SetMemberData(MonsterData monster)
     {
         if (monster == null)
@@ -28,7 +28,7 @@ public class MonsterSlot : MonoBehaviour
         InfoObject.SetActive(true);
         SOMonster _monster = ManagerAssets.Instance.MonsterDB.GetById(monster.ID);
         _monsterStats.Monster = _monster;
-        _monsterStats.SetMonsterStats(monster);
+        // _monsterStats.SetMonsterStats(monster);
         Image.sprite = _monsterStats.Monster.FrontImage;
         Name.text = _monsterStats.Monster.Name;
         // UpdateStat(LevelBar, LevelText, monster.Level, _monster.MaxLevel);

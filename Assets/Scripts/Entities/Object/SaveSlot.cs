@@ -27,7 +27,7 @@ public class SaveSlot : MonoBehaviour
         PlaySave.onClick.AddListener(() =>
         {
             ManagerSave.Instance.Load(saveSlot);
-            StartCoroutine(ManagerScene.Instance.LoadScene("Test"));
+            StartCoroutine(ManagerScene.Instance.LoadScene("World"));
         });
         SaveInfo.SetActive(true);
     }

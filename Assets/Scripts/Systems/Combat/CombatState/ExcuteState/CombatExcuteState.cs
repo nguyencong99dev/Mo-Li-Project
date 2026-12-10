@@ -1,48 +1,43 @@
 using System.Collections;
+using System.Collections.Generic;
 using System.Threading.Tasks;
 
 public class CombatExcuteState : CombatState
 {
-    public CombatExcuteState(CombatController controller) : base(controller) { }
+    public CombatExcuteState(CombatController ctrl, SBattleContext ctx) : base(ctrl, ctx) { }
 
-    public override async Task EnterState()
+    public override async Task EnterState(SBattleContext ctx)
     {
-        await HandleEnterState();
+        UnityEngine.Debug.Log("Action State Start");
+
+        EventBus<SCombatState>.Publish(new SCombatState
+        {
+            State = SetEventState(this)
+        });
+
+        CombatCommand Command = ToCommand(Controller, Context);
+
+        await Command.Execute(Context);
+
+        await Controller.ChangeState(new CombatCheckSate(Controller, Context));
     }
     public override async Task UpdateState() { }
     public override async Task ExitState()
     {
-        await HandleExitState();
-    }
-    private async Task HandleEnterState()
-    {
-        UnityEngine.Debug.Log("Action State Start");
-
-        CombatCommand Command = ToCommand(combatController,combatController._pendingAction.Action);
-
-        await Command.Execute();
-        
-        await combatController.ChangeState(new CombatCheckSate(combatController));
-    }
-    private async Task HandleExitState()
-    {
-        // combatController.Tar.SetActorActive(false);
-        var Queue = new ActionQueue();
-        combatController._pendingAction = new()
-        {
-            Queue = Queue
-        };
         UnityEngine.Debug.Log("Action State End");
     }
-
-    public CombatCommand ToCommand(CombatController controller,ActionType action)
+    public CombatCommand ToCommand(CombatController controller, SBattleContext ctx)
     {
-        return action switch
+        switch (ctx.Action)
         {
-            ActionType.Skill => new UseSkillCommand(controller),
-            ActionType.Item => new UseItemCommand(controller),
-            ActionType.Flee => new FleeCommand(controller),
-            _ => throw new System.ArgumentOutOfRangeException($"Chưa cấu hình Command cho {action}")
-        };
+            case ActionType.Skill: return new CastSkillCommand(controller, ctx);
+            case ActionType.Item:
+                var ActionTimming = ctx.Item._effects.Exists((e) => e.payload is TammingPayload);
+                if (ctx.Action == ActionType.Item && ActionTimming) return new CaptureCommand(controller, ctx);
+                else return new UseItemCommand(controller, ctx);
+            case ActionType.Switch: return new SwitchCommand(controller, ctx);
+            case ActionType.Flee: return new FleeCommand(controller, ctx);
+            default: throw new System.ArgumentOutOfRangeException($"Chưa cấu hình Command cho {ctx.Action}");
+        }
     }
 }

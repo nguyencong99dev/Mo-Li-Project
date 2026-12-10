@@ -12,6 +12,7 @@ public class ManagerAssets : MonoBehaviour
     public DatabaseSkill SkillDB { get; private set; }
     private async void Awake()
     {
+        
         if (Instance == null)
         {
             Instance = this;

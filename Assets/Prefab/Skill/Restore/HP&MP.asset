@@ -12,14 +12,36 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6a56ab98b80f8f74eab1616529dc4271, type: 3}
   m_Name: HP&MP
   m_EditorClassIdentifier: Assembly-CSharp::SOSkill
-  ID: 
-  Name: 
-  Image: {fileID: 0}
+  ID: skill_004
+  Name: Restore SP&MP
+  Image: {fileID: -8669341311543686296, guid: c6fa1838665e0434ba86b898aa35346b, type: 3}
   mpCost: 0
   skillType: 0
-  targetType: 0
+  targetType: 1
   AnimationClip: {fileID: 0}
-  _effects: []
+  _effects:
+  - rid: 5624628035453190316
+  - rid: 5624628035453190318
   references:
     version: 2
-    RefIds: []
+    RefIds:
+    - rid: 5624628035453190316
+      type: {class: EffectContext, ns: , asm: Assembly-CSharp}
+      data:
+        Effect: {fileID: 11400000, guid: 57c020b2ba8fc1f4699b256219ffd003, type: 2}
+        payload:
+          rid: 5624628035453190317
+    - rid: 5624628035453190317
+      type: {class: RestorePayload, ns: , asm: Assembly-CSharp}
+      data:
+        amount: 50
+    - rid: 5624628035453190318
+      type: {class: EffectContext, ns: , asm: Assembly-CSharp}
+      data:
+        Effect: {fileID: 11400000, guid: b45353e9e91360245b4afce3db788430, type: 2}
+        payload:
+          rid: 5624628035453190319
+    - rid: 5624628035453190319
+      type: {class: RestorePayload, ns: , asm: Assembly-CSharp}
+      data:
+        amount: 50

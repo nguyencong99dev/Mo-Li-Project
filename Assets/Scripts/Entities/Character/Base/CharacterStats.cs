@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-public abstract class CharacterStats : IHasHealth, IHasMana, IHasStamina
+public abstract class CharacterStats
 {
     public abstract float MaxHP { get; }
     public abstract float MaxSP { get; }
@@ -27,5 +27,4 @@ public abstract class CharacterStats : IHasHealth, IHasMana, IHasStamina
     public event Action<float, float> OnHPChanged;
     public event Action<float, float> OnMPChanged;
     public event Action<float, float> OnSPChanged;
-    
 }

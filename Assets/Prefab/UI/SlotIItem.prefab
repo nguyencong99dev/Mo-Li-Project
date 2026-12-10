@@ -206,7 +206,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 5792802239391150484, guid: 7d950a635b2fec346aebde2051e5b697, type: 3}
+  m_Sprite: {fileID: 9167033657735099162, guid: c6fa1838665e0434ba86b898aa35346b, type: 3}
   m_Type: 1
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -215,7 +215,7 @@ MonoBehaviour:
   m_FillClockwise: 1
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 0.3
+  m_PixelsPerUnitMultiplier: 0.2
 --- !u!114 &-4553040785568760045
 MonoBehaviour:
   m_ObjectHideFlags: 0

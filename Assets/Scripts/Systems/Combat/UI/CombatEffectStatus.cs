@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class CombatEffectStatus : MonoBehaviour
 {
-    [SerializeField] private SlotEffect effectPrefab; // Đổi tên cho rõ ràng đây là Prefab
+    [SerializeField] private SlotEffect effectPrefab;
 
     public List<EffectContext> ListEffect { get; private set; } = new List<EffectContext>();
 

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Blastoise
+  m_Controller: {fileID: 9100000, guid: a02719d3941c4d6419733f0e812d0b43, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: aaa1ee9b020b2ab4daff92a4236ce760, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d405125d745259e42a77cfd0dc33e531, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 4853e90c464e7724cac27cabc277f1fe, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4853e90c464e7724cac27cabc277f1fe, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fc2b75f9fc043e74a85e1ac6b268e61d, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: fc2b75f9fc043e74a85e1ac6b268e61d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 99ddfd0e0851c494f8eb1e21515c59ef, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 99ddfd0e0851c494f8eb1e21515c59ef, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 6d4d1cc578ae1474ea61dbf1e00e5d9a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6d4d1cc578ae1474ea61dbf1e00e5d9a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 71e2d314ed23116499c923e713327e44, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 84c8b51f6531b0b47bf43d7ae5c959df, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: d47ea06b235471f408e01873a0ecb675, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: d47ea06b235471f408e01873a0ecb675, type: 2}

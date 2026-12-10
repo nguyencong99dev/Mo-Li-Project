@@ -2,11 +2,11 @@ using System;
 using System.Threading.Tasks;
 using UnityEngine;
 
-public class MonsterStats : IHasHealth, IHasMana, IHasStamina
+public abstract class MonsterStats : IHasHealth, IHasMana
 {
     public SOMonster Monster;
     [SerializeField] private float _level = 1;
-    // [SerializeField] private float _exp = 0;
+    [SerializeField] private float _currentExp = 0;
     [SerializeField] private float _currentHP;
     [SerializeField] private float _currentMP;
     [SerializeField] private float _currentSP;
@@ -25,42 +25,23 @@ public class MonsterStats : IHasHealth, IHasMana, IHasStamina
         get => _currentMP;
         set { _currentMP = Mathf.Clamp(value, 0, MaxMP); OnMPChanged?.Invoke(_currentMP, MaxMP); }
     }
-    public float CurrentSP
+    public float CurrentExp
     {
-        get => _currentSP;
-        set { _currentSP = Mathf.Clamp(value, 0, MaxSP); OnSPChanged?.Invoke(_currentSP, MaxSP); }
+        get => _currentExp;
+        set { _currentExp = Mathf.Clamp(value, 0, MaxExp); OnExpChanged?.Invoke(_currentExp, MaxExp); }
     }
     public float MaxHP => _level * Monster.HPPerLV;
     public float MaxMP => _level * Monster.MPPerLV;
     public float MaxSP => 0;
+    public float MaxExp = 200f;
     public float Speed => _level * Monster.SpeedPerLV;
     public event Action<float> OnLevelChanged;
     public event Action<float, float> OnHPChanged;
     public event Action<float, float> OnMPChanged;
-    public event Action<float, float> OnSPChanged;
-    public void SetMonsterStats(MonsterData _monsterData)
-    {
-        Monster = ManagerAssets.Instance.MonsterDB.GetById(_monsterData.ID);
-        JsonUtility.FromJsonOverwrite(JsonUtility.ToJson(_monsterData), this);
-    }
-    public void TakeDamage(float damage)
-    {
-        CurrentHP = Mathf.Max(_currentHP - damage, 0);
-    }
-    public void RestoreHP(float amount)
-    {
-        CurrentHP += amount;
-    }
-    public void RestoreMP(float amount)
-    {
-        CurrentMP += amount;
-    }
-    public void UseSkill(float mana)
-    {
-        CurrentMP = Mathf.Max(_currentMP - mana, 0);
-    }
-    public void Attack()
-    {
-        
-    }
+    public event Action<float, float> OnExpChanged;
+    // public void SetMonsterStats(MonsterData _monsterData)
+    // {
+    //     Monster = ManagerAssets.Instance.MonsterDB.GetById(_monsterData.ID);
+    //     JsonUtility.FromJsonOverwrite(JsonUtility.ToJson(_monsterData), this);
+    // }
 }

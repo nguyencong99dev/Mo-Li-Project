@@ -14,6 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SOEffect
   EffectId: bleeding
   EffectName: Bleeding
+  type: 0
   Image: {fileID: -2677059442804706410, guid: 509cbe1367816bd4ab6e04d0228986f6, type: 3}
+  CanAddEffect: 1
   description: 
   AnimationClip: {fileID: 7400000, guid: 4cd40c4ac64898548a1eda2c9332fa33, type: 2}
