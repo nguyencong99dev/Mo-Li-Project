@@ -7,17 +7,12 @@ using UnityEngine;
 public class RestorePayload : EffectPayload
 {
     public float amount;
-    public override bool CanApply(ICombatMonster a, ICombatMonster t)
+    public override bool CanApply(CombatSlotMonster a, CombatSlotMonster t)
     {
-        return !Roll(a,t);
+        return true;
     }
-    public override bool Roll(ICombatMonster a, ICombatMonster t)
+    public override void Apply(CombatSlotMonster a, CombatSlotMonster t)
     {
-        return false;
+        a.RestoreHP(amount);
     }
-    public override void Apply(ICombatMonster a, ICombatMonster t)
-    {
-        t.Stats.RestoreHP(amount);
-    }
-
 }

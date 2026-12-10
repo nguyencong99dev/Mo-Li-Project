@@ -42,7 +42,7 @@ public class GenericObjectPool<T> where T : Component
     private void OnGet(T item)
     {
         item.gameObject.SetActive(true);
-        
+
         // Nếu component có kế thừa IPoolable thì tự gọi hàm OnSpawn
         if (item is IPoolable poolable) poolable.OnSpawn();
     }
@@ -59,8 +59,17 @@ public class GenericObjectPool<T> where T : Component
     {
         Object.Destroy(item.gameObject);
     }
-    
+
     // Các hàm Helper để bên ngoài gọi
     public T Get() => _pool.Get();
+    public void Clear() => _pool.Clear();
     public void Release(T item) => _pool.Release(item);
+    public void ReleaseAll()
+    {
+        for (int i = 0; i < _parent.childCount; i++)
+        {
+            if (!_parent.GetChild(i).TryGetComponent<T>(out var item)) continue;
+            _pool.Release(item);
+        }
+    }
 }

@@ -45,7 +45,7 @@ A generic **EventBus** built on struct events (no heap allocation per event) wit
 ### Combat Engine
 
 - **State Pattern**: combat phases (Start → Player → Enemy → Execute → Check) are states, and the player's decision flow is a set of sub-states: **Select Action → Select Target → Confirm**.
-- **Command Pattern**: skills, item usage, and fleeing are modeled as Command objects (`UseSkillCommand`, `UseItemCommand`, `FleeCommand`).
+- **Command Pattern**: skills, item usage, and fleeing are modeled as Command objects (`CastSkillCommand`, `UseItemCommand`, `FleeCommand`).
 - **Async ActionQueue**: commands are executed sequentially and asynchronously. **Priority insertion** lets interrupt reactions (e.g., a monster fainting) jump the queue, and **reentrancy guards** prevent the queue from being processed recursively.
 - `CombatCalculator` isolates damage and stat math from state logic.
 

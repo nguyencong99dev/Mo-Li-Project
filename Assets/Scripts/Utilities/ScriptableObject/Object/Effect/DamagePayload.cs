@@ -8,17 +8,17 @@ public class DamagePayload : EffectPayload
 {
     public float damage;
 
-    public override bool CanApply(ICombatMonster a, ICombatMonster t)
+    public override bool CanApply(CombatSlotMonster a, CombatSlotMonster t)
     {
-        return !Roll(a,t);
+        return true;
     }
-    public override bool Roll(ICombatMonster a, ICombatMonster t)
+    public override void Apply(CombatSlotMonster a, CombatSlotMonster t)
     {
-        return false;
-    }
-    public override void Apply(ICombatMonster a, ICombatMonster t)
-    {
-        t.Stats.TakeDamage(damage);
+        // symbolize 
+        float defend = 10f;
+        float finalDamage = damage - defend;
+
+        t.TakeDame(a.Monster.ID, finalDamage);
     }
 
 }

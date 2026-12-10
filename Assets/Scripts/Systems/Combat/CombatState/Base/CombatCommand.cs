@@ -2,15 +2,15 @@ using System.Threading.Tasks;
 
 public abstract class CombatCommand
 {
-    protected CombatController controller;
-    protected SBattleContext BattleActionContext ;
-    public CombatSlotMonster Actor => BattleActionContext.Actor;
-    public CombatSlotMonster Target => BattleActionContext.Target;
-    public CombatCommand(CombatController controller)
+    protected CombatController Controller;
+    protected SBattleContext   Context ;
+    public CombatSlotMonster Actor => Context.Actor;
+    public CombatSlotMonster Target => Context.Target;
+    public CombatCommand(CombatController ctrl,SBattleContext ctx)
     {
-        this.controller = controller;
-        BattleActionContext = controller._pendingAction;
+        Controller = ctrl;
+        Context = ctx;
     }
-    public abstract Task Execute();
+    public abstract Task Execute(SBattleContext ctx);
 
 }

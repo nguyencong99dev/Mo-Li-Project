@@ -33,4 +33,4 @@ MonoBehaviour:
     - rid: 8448105973971943867
       type: {class: DamagePayload, ns: , asm: Assembly-CSharp}
       data:
-        damage: 100
+        damage: 67

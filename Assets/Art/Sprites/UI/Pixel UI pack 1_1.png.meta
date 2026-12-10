@@ -1,0 +1,1186 @@
+fileFormatVersion: 2
+guid: ba217ec5058ff2248bd38f19cde7ec1e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6167547429001689172
+    second: Pixel UI pack 1_1_0
+  - first:
+      213: -115326342387788103
+    second: Pixel UI pack 1_1_1
+  - first:
+      213: 5442766005745811197
+    second: Pixel UI pack 1_1_2
+  - first:
+      213: 1550474323163817572
+    second: Pixel UI pack 1_1_3
+  - first:
+      213: 6763969509480354084
+    second: Pixel UI pack 1_1_4
+  - first:
+      213: -3650090904074394501
+    second: Pixel UI pack 1_1_5
+  - first:
+      213: -6839239647213832703
+    second: Pixel UI pack 1_1_6
+  - first:
+      213: -6042773014216571578
+    second: Pixel UI pack 1_1_7
+  - first:
+      213: -4451853193222398324
+    second: Pixel UI pack 1_1_8
+  - first:
+      213: 1025412135136341748
+    second: Pixel UI pack 1_1_9
+  - first:
+      213: -5415196478886951365
+    second: Pixel UI pack 1_1_10
+  - first:
+      213: -7522853595192158082
+    second: Pixel UI pack 1_1_11
+  - first:
+      213: 5636452841337920895
+    second: Pixel UI pack 1_1_12
+  - first:
+      213: -3176370991219440394
+    second: Pixel UI pack 1_1_13
+  - first:
+      213: 6536935631085257478
+    second: Pixel UI pack 1_1_14
+  - first:
+      213: 2188121106218753428
+    second: Pixel UI pack 1_1_15
+  - first:
+      213: 3159852043833006057
+    second: Pixel UI pack 1_1_16
+  - first:
+      213: 1957854056495168343
+    second: Pixel UI pack 1_1_17
+  - first:
+      213: 1476218733326386152
+    second: Pixel UI pack 1_1_18
+  - first:
+      213: -9082623768913944519
+    second: Pixel UI pack 1_1_19
+  - first:
+      213: 5100631214325127936
+    second: Pixel UI pack 1_1_20
+  - first:
+      213: 1555387972969846213
+    second: Pixel UI pack 1_1_21
+  - first:
+      213: 2102335345278125290
+    second: Pixel UI pack 1_1_22
+  - first:
+      213: 808231429501201763
+    second: Pixel UI pack 1_1_23
+  - first:
+      213: -9115509832665437265
+    second: Pixel UI pack 1_1_24
+  - first:
+      213: 4092970411202758207
+    second: Pixel UI pack 1_1_25
+  - first:
+      213: 8712301207726946517
+    second: Pixel UI pack 1_1_26
+  - first:
+      213: -8299902849543461591
+    second: Pixel UI pack 1_1_27
+  - first:
+      213: -5262316838614928357
+    second: Pixel UI pack 1_1_28
+  - first:
+      213: 8579128135812110935
+    second: Pixel UI pack 1_1_29
+  - first:
+      213: -5725111175303566267
+    second: Pixel UI pack 1_1_30
+  - first:
+      213: -2722275264107821789
+    second: Pixel UI pack 1_1_31
+  - first:
+      213: -5807014099285378950
+    second: Pixel UI pack 1_1_32
+  - first:
+      213: -7698139313797811596
+    second: Pixel UI pack 1_1_33
+  - first:
+      213: -8485008654534682310
+    second: Pixel UI pack 1_1_34
+  - first:
+      213: 3111643537159155414
+    second: Pixel UI pack 1_1_35
+  - first:
+      213: 8092938548950073390
+    second: Pixel UI pack 1_1_36
+  - first:
+      213: -984737778420563288
+    second: Pixel UI pack 1_1_37
+  - first:
+      213: 3303854306324796566
+    second: Pixel UI pack 1_1_38
+  - first:
+      213: -7391886592703280295
+    second: Pixel UI pack 1_1_39
+  - first:
+      213: -2073750243982341772
+    second: Pixel UI pack 1_1_40
+  - first:
+      213: 5546623879359387429
+    second: Pixel UI pack 1_1_41
+  - first:
+      213: -438826324782534856
+    second: Pixel UI pack 1_1_42
+  - first:
+      213: 9127402460684866463
+    second: Pixel UI pack 1_1_43
+  - first:
+      213: -4052995675035417947
+    second: Pixel UI pack 1_1_44
+  - first:
+      213: -3599761093658441006
+    second: Pixel UI pack 1_1_45
+  - first:
+      213: 1351996520483394430
+    second: Pixel UI pack 1_1_46
+  - first:
+      213: 5383530016007005774
+    second: Pixel UI pack 1_1_47
+  - first:
+      213: 1381924741623816524
+    second: Pixel UI pack 1_1_48
+  - first:
+      213: 648470461531776584
+    second: Pixel UI pack 1_1_49
+  - first:
+      213: -4351825693512113456
+    second: Pixel UI pack 1_1_50
+  - first:
+      213: 7656573540544464049
+    second: Pixel UI pack 1_1_51
+  - first:
+      213: -8230279880272195459
+    second: Pixel UI pack 1_1_52
+  - first:
+      213: -2589899707395367684
+    second: Pixel UI pack 1_1_53
+  - first:
+      213: 5752087927746478650
+    second: Pixel UI pack 1_1_54
+  - first:
+      213: 7890858271002704082
+    second: Pixel UI pack 1_1_55
+  - first:
+      213: -4725407483348763321
+    second: Pixel UI pack 1_1_56
+  - first:
+      213: 7618045025239745182
+    second: Pixel UI pack 1_1_57
+  - first:
+      213: -8880903344994005070
+    second: Pixel UI pack 1_1_58
+  - first:
+      213: -275002664595886798
+    second: Pixel UI pack 1_1_59
+  - first:
+      213: -6492416064960981644
+    second: Pixel UI pack 1_1_60
+  - first:
+      213: -8142593613063964598
+    second: Pixel UI pack 1_1_61
+  - first:
+      213: -7789761505641338207
+    second: Pixel UI pack 1_1_62
+  - first:
+      213: -1145717037912593796
+    second: Pixel UI pack 1_1_63
+  - first:
+      213: 7954921874627335642
+    second: Pixel UI pack 1_1_64
+  - first:
+      213: -2292493367823817664
+    second: Pixel UI pack 1_1_65
+  - first:
+      213: -1888989179131796497
+    second: Pixel UI pack 1_1_66
+  - first:
+      213: 5743587252219492015
+    second: Pixel UI pack 1_1_67
+  - first:
+      213: 3505474403480253156
+    second: Pixel UI pack 1_1_68
+  - first:
+      213: 6680945678581102167
+    second: Pixel UI pack 1_1_69
+  - first:
+      213: 8827546650382299726
+    second: Pixel UI pack 1_1_70
+  - first:
+      213: -8420251736146241135
+    second: Pixel UI pack 1_1_71
+  - first:
+      213: -4949957882102686059
+    second: Pixel UI pack 1_1_72
+  - first:
+      213: 2888704408417562232
+    second: Pixel UI pack 1_1_73
+  - first:
+      213: -2498007613302530960
+    second: Pixel UI pack 1_1_74
+  - first:
+      213: -7795808970256642807
+    second: Pixel UI pack 1_1_75
+  - first:
+      213: 3626041748704615470
+    second: Pixel UI pack 1_1_76
+  - first:
+      213: 1090481459264730029
+    second: Pixel UI pack 1_1_77
+  - first:
+      213: -6572955848914811289
+    second: Pixel UI pack 1_1_78
+  - first:
+      213: -455770976410464277
+    second: Pixel UI pack 1_1_79
+  - first:
+      213: -5624035204219714407
+    second: Pixel UI pack 1_1_80
+  - first:
+      213: 7417888787964664105
+    second: Pixel UI pack 1_1_81
+  - first:
+      213: 1141495884092276719
+    second: Pixel UI pack 1_1_82
+  - first:
+      213: -422405352529139284
+    second: Pixel UI pack 1_1_83
+  - first:
+      213: 8964472736783159320
+    second: Pixel UI pack 1_1_84
+  - first:
+      213: -8114391314944392749
+    second: Pixel UI pack 1_1_85
+  - first:
+      213: -6242516859133320294
+    second: Pixel UI pack 1_1_86
+  - first:
+      213: 4971212441263734871
+    second: Pixel UI pack 1_1_87
+  - first:
+      213: -7198013120879565098
+    second: Pixel UI pack 1_1_88
+  - first:
+      213: -4688623144511780471
+    second: Pixel UI pack 1_1_89
+  - first:
+      213: 11771425663656427
+    second: Pixel UI pack 1_1_90
+  - first:
+      213: 2605709757995066717
+    second: Pixel UI pack 1_1_91
+  - first:
+      213: -5582005866617553535
+    second: Pixel UI pack 1_1_92
+  - first:
+      213: -4667107440154847290
+    second: Pixel UI pack 1_1_93
+  - first:
+      213: -6447589269963527484
+    second: Pixel UI pack 1_1_94
+  - first:
+      213: -3556904493087120122
+    second: Pixel UI pack 1_1_95
+  - first:
+      213: -7787382939599120992
+    second: Pixel UI pack 1_1_96
+  - first:
+      213: 9118647309667974340
+    second: Pixel UI pack 1_1_97
+  - first:
+      213: 564798223748631069
+    second: Pixel UI pack 1_1_98
+  - first:
+      213: 1533210486371434831
+    second: Pixel UI pack 1_1_99
+  - first:
+      213: 7220973780080529561
+    second: Pixel UI pack 1_1_100
+  - first:
+      213: -5826001859792548485
+    second: Pixel UI pack 1_1_101
+  - first:
+      213: -4722159431568282412
+    second: Pixel UI pack 1_1_102
+  - first:
+      213: 862457165594713750
+    second: Pixel UI pack 1_1_103
+  - first:
+      213: -8702828162429516443
+    second: Pixel UI pack 1_1_104
+  - first:
+      213: 5613537481059639462
+    second: Pixel UI pack 1_1_105
+  - first:
+      213: 1992190797535915234
+    second: Pixel UI pack 1_1_106
+  - first:
+      213: 3263938579254389901
+    second: Pixel UI pack 1_1_107
+  - first:
+      213: -1809106794801990635
+    second: Pixel UI pack 1_1_108
+  - first:
+      213: -8480737446048463014
+    second: Pixel UI pack 1_1_109
+  - first:
+      213: 6572353912256640412
+    second: Pixel UI pack 1_1_110
+  - first:
+      213: -19139526022220869
+    second: Pixel UI pack 1_1_111
+  - first:
+      213: -7713511129342582503
+    second: Pixel UI pack 1_1_112
+  - first:
+      213: -3632163131223015454
+    second: Pixel UI pack 1_1_113
+  - first:
+      213: 3460415929154154566
+    second: Pixel UI pack 1_1_114
+  - first:
+      213: -7213895992984438665
+    second: Pixel UI pack 1_1_115
+  - first:
+      213: 4746985952518822049
+    second: Pixel UI pack 1_1_116
+  - first:
+      213: -4600773655757008017
+    second: Pixel UI pack 1_1_117
+  - first:
+      213: -2333065403594749735
+    second: Pixel UI pack 1_1_118
+  - first:
+      213: -8097577290316488926
+    second: Pixel UI pack 1_1_119
+  - first:
+      213: 4691367519748850352
+    second: Pixel UI pack 1_1_120
+  - first:
+      213: 6914741454047306820
+    second: Pixel UI pack 1_1_121
+  - first:
+      213: -8762113271182487976
+    second: Pixel UI pack 1_1_122
+  - first:
+      213: 4759664436207417955
+    second: Pixel UI pack 1_1_123
+  - first:
+      213: -3792135898411838271
+    second: Pixel UI pack 1_1_124
+  - first:
+      213: 4411969518268513812
+    second: Pixel UI pack 1_1_125
+  - first:
+      213: 3506366420582221192
+    second: Pixel UI pack 1_1_126
+  - first:
+      213: 8321379984268345445
+    second: Pixel UI pack 1_1_127
+  - first:
+      213: -411437424571912075
+    second: Pixel UI pack 1_1_128
+  - first:
+      213: -8525229412919263700
+    second: Pixel UI pack 1_1_129
+  - first:
+      213: 2455272828305596097
+    second: Pixel UI pack 1_1_130
+  - first:
+      213: 8996483362451277442
+    second: Pixel UI pack 1_1_131
+  - first:
+      213: 7210032765747626908
+    second: Pixel UI pack 1_1_132
+  - first:
+      213: -8908112117595718280
+    second: Pixel UI pack 1_1_133
+  - first:
+      213: 8511692472219586103
+    second: Pixel UI pack 1_1_134
+  - first:
+      213: 6499558595447560632
+    second: Pixel UI pack 1_1_135
+  - first:
+      213: 6022272672633450612
+    second: Pixel UI pack 1_1_136
+  - first:
+      213: 7108827301312004706
+    second: Pixel UI pack 1_1_137
+  - first:
+      213: 73522740931248319
+    second: Pixel UI pack 1_1_138
+  - first:
+      213: 3439653278303719399
+    second: Pixel UI pack 1_1_139
+  - first:
+      213: -6190963326898711270
+    second: Pixel UI pack 1_1_140
+  - first:
+      213: -4896452830276923545
+    second: Pixel UI pack 1_1_141
+  - first:
+      213: 2688309669131124173
+    second: Pixel UI pack 1_1_142
+  - first:
+      213: 8925017515754466230
+    second: Pixel UI pack 1_1_143
+  - first:
+      213: 2478967131955103107
+    second: Pixel UI pack 1_1_144
+  - first:
+      213: 6490822917498192330
+    second: Pixel UI pack 1_1_145
+  - first:
+      213: -8124054714364117581
+    second: Pixel UI pack 1_1_146
+  - first:
+      213: -2446464141540587550
+    second: Pixel UI pack 1_1_147
+  - first:
+      213: -7146782104996053139
+    second: Pixel UI pack 1_1_148
+  - first:
+      213: -8127313193802262970
+    second: Pixel UI pack 1_1_149
+  - first:
+      213: 8829921078488412693
+    second: Pixel UI pack 1_1_150
+  - first:
+      213: -6689804990102830779
+    second: Pixel UI pack 1_1_151
+  - first:
+      213: 5797932169031091743
+    second: Pixel UI pack 1_1_152
+  - first:
+      213: 4460906191806150533
+    second: Pixel UI pack 1_1_153
+  - first:
+      213: 268673090570607039
+    second: Pixel UI pack 1_1_154
+  - first:
+      213: 2779964746925543428
+    second: Pixel UI pack 1_1_155
+  - first:
+      213: 2007644506761091166
+    second: Pixel UI pack 1_1_156
+  - first:
+      213: -2198763865435141125
+    second: Pixel UI pack 1_1_157
+  - first:
+      213: 8415138830760311644
+    second: Pixel UI pack 1_1_158
+  - first:
+      213: 8591615193830569704
+    second: Pixel UI pack 1_1_159
+  - first:
+      213: -8993159301539565383
+    second: Pixel UI pack 1_1_160
+  - first:
+      213: -4291331188737523305
+    second: Pixel UI pack 1_1_161
+  - first:
+      213: -6573280944605203039
+    second: Pixel UI pack 1_1_162
+  - first:
+      213: -2145904953122960508
+    second: Pixel UI pack 1_1_163
+  - first:
+      213: -2655205619059724240
+    second: Pixel UI pack 1_1_164
+  - first:
+      213: -6940955120896610583
+    second: Pixel UI pack 1_1_165
+  - first:
+      213: 2455733590632506856
+    second: Pixel UI pack 1_1_166
+  - first:
+      213: -3294423078022457824
+    second: Pixel UI pack 1_1_167
+  - first:
+      213: -6413025817042125672
+    second: Pixel UI pack 1_1_168
+  - first:
+      213: -8471924323639904452
+    second: Pixel UI pack 1_1_169
+  - first:
+      213: 6733550530962340874
+    second: Pixel UI pack 1_1_170
+  - first:
+      213: 2490165781784676296
+    second: Pixel UI pack 1_1_171
+  - first:
+      213: -8786396497722222247
+    second: Pixel UI pack 1_1_172
+  - first:
+      213: 1074295249910367481
+    second: Pixel UI pack 1_1_173
+  - first:
+      213: -4758770046590305930
+    second: Pixel UI pack 1_1_174
+  - first:
+      213: -4482871587626283183
+    second: Pixel UI pack 1_1_175
+  - first:
+      213: -5661557063941485934
+    second: Pixel UI pack 1_1_176
+  - first:
+      213: 4395164384660838429
+    second: Pixel UI pack 1_1_177
+  - first:
+      213: 611675200526043423
+    second: Pixel UI pack 1_1_178
+  - first:
+      213: 2280161564433565034
+    second: Pixel UI pack 1_1_179
+  - first:
+      213: 954710665285811691
+    second: Pixel UI pack 1_1_180
+  - first:
+      213: 3867695488949303378
+    second: Pixel UI pack 1_1_181
+  - first:
+      213: 7638070499468061831
+    second: Pixel UI pack 1_1_182
+  - first:
+      213: -7316008096957324787
+    second: Pixel UI pack 1_1_183
+  - first:
+      213: -392075133381922559
+    second: Pixel UI pack 1_1_184
+  - first:
+      213: 1706399369944989352
+    second: Pixel UI pack 1_1_185
+  - first:
+      213: 3442992027455948331
+    second: Pixel UI pack 1_1_186
+  - first:
+      213: -9166755598739648905
+    second: Pixel UI pack 1_1_187
+  - first:
+      213: 6557279058729442639
+    second: Pixel UI pack 1_1_188
+  - first:
+      213: 1002582165818505787
+    second: Pixel UI pack 1_1_189
+  - first:
+      213: 1766305783556124684
+    second: Pixel UI pack 1_1_190
+  - first:
+      213: -2926319606096820928
+    second: Pixel UI pack 1_1_191
+  - first:
+      213: 7744222731899314232
+    second: Pixel UI pack 1_1_192
+  - first:
+      213: -2622552412419542140
+    second: Pixel UI pack 1_1_193
+  - first:
+      213: -5104983940272906566
+    second: Pixel UI pack 1_1_194
+  - first:
+      213: -6177059094357402440
+    second: Pixel UI pack 1_1_195
+  - first:
+      213: -9025947735472361039
+    second: Pixel UI pack 1_1_196
+  - first:
+      213: -5430921598278207610
+    second: Pixel UI pack 1_1_197
+  - first:
+      213: -471991616344034376
+    second: Pixel UI pack 1_1_198
+  - first:
+      213: -7068684162796827374
+    second: Pixel UI pack 1_1_199
+  - first:
+      213: 1250516695695487003
+    second: Pixel UI pack 1_1_200
+  - first:
+      213: 68244222849288767
+    second: Pixel UI pack 1_1_201
+  - first:
+      213: -2732433824611283285
+    second: Pixel UI pack 1_1_202
+  - first:
+      213: 5396417375696185745
+    second: Pixel UI pack 1_1_203
+  - first:
+      213: 8768164808292513610
+    second: Pixel UI pack 1_1_204
+  - first:
+      213: -7276342821713768136
+    second: Pixel UI pack 1_1_205
+  - first:
+      213: -8021587169565593337
+    second: Pixel UI pack 1_1_206
+  - first:
+      213: 4901908695308599593
+    second: Pixel UI pack 1_1_207
+  - first:
+      213: -1004368517165119484
+    second: Pixel UI pack 1_1_208
+  - first:
+      213: -6842333971667046409
+    second: Pixel UI pack 1_1_209
+  - first:
+      213: -7536389734412433757
+    second: Pixel UI pack 1_1_210
+  - first:
+      213: -1749715927259417763
+    second: Pixel UI pack 1_1_211
+  - first:
+      213: 8721777080632175360
+    second: Pixel UI pack 1_1_212
+  - first:
+      213: -4517589964715574758
+    second: Pixel UI pack 1_1_213
+  - first:
+      213: 6593914770761670541
+    second: Pixel UI pack 1_1_214
+  - first:
+      213: -5357619339008179371
+    second: Pixel UI pack 1_1_215
+  - first:
+      213: -727381472233691728
+    second: Pixel UI pack 1_1_216
+  - first:
+      213: -4522720616197054418
+    second: Pixel UI pack 1_1_217
+  - first:
+      213: -5374060760615588081
+    second: Pixel UI pack 1_1_218
+  - first:
+      213: -5127382055920799201
+    second: Pixel UI pack 1_1_219
+  - first:
+      213: -7586235226806498824
+    second: Pixel UI pack 1_1_220
+  - first:
+      213: 6964667001956558670
+    second: Pixel UI pack 1_1_221
+  - first:
+      213: -3002913559314494905
+    second: Pixel UI pack 1_1_222
+  - first:
+      213: 2727822632001624975
+    second: Pixel UI pack 1_1_223
+  - first:
+      213: 4322626821741439931
+    second: Pixel UI pack 1_1_224
+  - first:
+      213: -4549817411815166844
+    second: Pixel UI pack 1_1_225
+  - first:
+      213: -7878344276355412916
+    second: Pixel UI pack 1_1_226
+  - first:
+      213: -9098176803892535202
+    second: Pixel UI pack 1_1_227
+  - first:
+      213: -7200168445866708637
+    second: Pixel UI pack 1_1_228
+  - first:
+      213: 1292997397150618052
+    second: Pixel UI pack 1_1_229
+  - first:
+      213: 810637701266113621
+    second: Pixel UI pack 1_1_230
+  - first:
+      213: 4290899300431189015
+    second: Pixel UI pack 1_1_231
+  - first:
+      213: -5580542976829456207
+    second: Pixel UI pack 1_1_232
+  - first:
+      213: -2525899248102084827
+    second: Pixel UI pack 1_1_233
+  - first:
+      213: -8063244175592636864
+    second: Pixel UI pack 1_1_234
+  - first:
+      213: -6930774909884811523
+    second: Pixel UI pack 1_1_235
+  - first:
+      213: 1654063864645007106
+    second: Pixel UI pack 1_1_236
+  - first:
+      213: 1942766836689301691
+    second: Pixel UI pack 1_1_237
+  - first:
+      213: -6720932211613470047
+    second: Pixel UI pack 1_1_238
+  - first:
+      213: 9014721932052847307
+    second: Pixel UI pack 1_1_239
+  - first:
+      213: 1041250891406794178
+    second: Pixel UI pack 1_1_240
+  - first:
+      213: -7198893336365119524
+    second: Pixel UI pack 1_1_241
+  - first:
+      213: 7457448909237125467
+    second: Pixel UI pack 1_1_242
+  - first:
+      213: -263185347910620449
+    second: Pixel UI pack 1_1_243
+  - first:
+      213: 5696200107557152556
+    second: Pixel UI pack 1_1_244
+  - first:
+      213: -8207811798408102788
+    second: Pixel UI pack 1_1_245
+  - first:
+      213: 1656167882830442543
+    second: Pixel UI pack 1_1_246
+  - first:
+      213: -1331854512619088758
+    second: Pixel UI pack 1_1_247
+  - first:
+      213: -8036307558385770920
+    second: Pixel UI pack 1_1_248
+  - first:
+      213: -51230711832850782
+    second: Pixel UI pack 1_1_249
+  - first:
+      213: -2358996665114249015
+    second: Pixel UI pack 1_1_250
+  - first:
+      213: 2568893975811695441
+    second: Pixel UI pack 1_1_251
+  - first:
+      213: 4829338146331147548
+    second: Pixel UI pack 1_1_252
+  - first:
+      213: -607571075051571676
+    second: Pixel UI pack 1_1_253
+  - first:
+      213: 2952127002704732087
+    second: Pixel UI pack 1_1_254
+  - first:
+      213: -5113713908096614905
+    second: Pixel UI pack 1_1_255
+  - first:
+      213: -7741637565368421285
+    second: Pixel UI pack 1_1_256
+  - first:
+      213: 8388271280473990205
+    second: Pixel UI pack 1_1_257
+  - first:
+      213: 5699696754824373556
+    second: Pixel UI pack 1_1_258
+  - first:
+      213: -1107167340427105295
+    second: Pixel UI pack 1_1_259
+  - first:
+      213: 3567015278084400751
+    second: Pixel UI pack 1_1_260
+  - first:
+      213: 6969417408712536611
+    second: Pixel UI pack 1_1_261
+  - first:
+      213: 3278290195156492899
+    second: Pixel UI pack 1_1_262
+  - first:
+      213: 1261731279289539691
+    second: Pixel UI pack 1_1_263
+  - first:
+      213: 5885209129104078077
+    second: Pixel UI pack 1_1_264
+  - first:
+      213: 6889296679551886283
+    second: Pixel UI pack 1_1_265
+  - first:
+      213: -1613241573163431063
+    second: Pixel UI pack 1_1_266
+  - first:
+      213: -7532983852714800684
+    second: Pixel UI pack 1_1_267
+  - first:
+      213: 2178268598688001507
+    second: Pixel UI pack 1_1_268
+  - first:
+      213: 9044210398262895143
+    second: Pixel UI pack 1_1_269
+  - first:
+      213: -2125850484413612694
+    second: Pixel UI pack 1_1_270
+  - first:
+      213: 417596610261514459
+    second: Pixel UI pack 1_1_271
+  - first:
+      213: -896596999119103966
+    second: Pixel UI pack 1_1_272
+  - first:
+      213: 7022142457707272165
+    second: Pixel UI pack 1_1_273
+  - first:
+      213: -2221564795272384304
+    second: Pixel UI pack 1_1_274
+  - first:
+      213: -3900329103150697796
+    second: Pixel UI pack 1_1_275
+  - first:
+      213: -1303016298046405206
+    second: Pixel UI pack 1_1_276
+  - first:
+      213: -3490120128108631374
+    second: Pixel UI pack 1_1_277
+  - first:
+      213: -5255780859328772530
+    second: Pixel UI pack 1_1_278
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 432
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 12, y: 12, z: 12, w: 12}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458f409a5b7879550800000000000000
+      internalID: 6167547429001689172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 432
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 7, y: 7, z: 6, w: 7}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a87f97ecf7d75b1438721f9c2e24eb8f
+      internalID: -1572679824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_2
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 416
+        width: 48
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 6, y: 5, z: 6, w: 5}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 87bc91c9298c356499e65c48675e857e
+      internalID: -744801239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 400
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 86639a8defa210f46a0f37e35bd37367
+      internalID: 224368397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_4
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 400
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d04176a3b4c83824c8420bf4248c357b
+      internalID: 1959961020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_5
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 416
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3e84363dedff6249b2d4b2ee6f7e20e
+      internalID: 2113428823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_6
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 384
+        width: 34
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13683755c5da5cf408db894abddec2b6
+      internalID: 2035714066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_7
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 432
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 9, y: 9, z: 9, w: 9}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 75d953d8fbddb85419ea6e4a24f13c0b
+      internalID: 1686809363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_8
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 449
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 7, y: 7, z: 7, w: 7}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7b91da096821144e9061c8c6e9a7a15
+      internalID: -947820890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pixel UI pack 1_1_9
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 257
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 7, y: 7, z: 7, w: 7}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe15d2f5f5fb7a448b35465c16988295
+      internalID: -1065378427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e246545c1da994742998d1edafbf9472
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":960.0,"y":480.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Pixel UI pack 1_1_0: 6167547429001689172
+      Pixel UI pack 1_1_1: -1572679824
+      Pixel UI pack 1_1_2: -744801239
+      Pixel UI pack 1_1_3: 224368397
+      Pixel UI pack 1_1_4: 1959961020
+      Pixel UI pack 1_1_5: 2113428823
+      Pixel UI pack 1_1_6: 2035714066
+      Pixel UI pack 1_1_7: 1686809363
+      Pixel UI pack 1_1_8: -947820890
+      Pixel UI pack 1_1_9: -1065378427
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

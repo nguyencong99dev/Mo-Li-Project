@@ -2,14 +2,17 @@ using UnityEngine;
 
 public class MonsterAnimStateBehaviour : StateMachineBehaviour
 {
-    override public void OnStateEnter(Animator animator, AnimatorStateInfo stateInfo, int layerIndex)
+    // public CombatMonsterHUD combatSlot;
+    override public void OnStateEnter(Animator a, AnimatorStateInfo i, int l)
     {
-        
+        // var combatSlot = a.GetComponentInParent<CombatMonsterHUD>();
+        // if (combatSlot) combatSlot.OnAnimationEnd(false);
     }
-
-    override public void OnStateExit(Animator animator, AnimatorStateInfo stateInfo, int layerIndex)
+    override public void OnStateExit(Animator a, AnimatorStateInfo s, int l)
     {
-        Debug.Log($"[{Time.frameCount}] EXIT monster normalizedTime={stateInfo.normalizedTime:F2}", animator);
-        animator.GetComponentInParent<CombatSlotMonster>()?.OnAnimationEnd(true);
+        var combatSlot = a.GetComponentInParent<CombatMonsterHUD>();
+        if (combatSlot) combatSlot.OnAnimationEnd(true);
+        Debug.Log($"[Death EXIT] {a.name} normalizedTime={s.normalizedTime:F2} " +
+                     $"active={a.gameObject.activeInHierarchy}\n{StackTraceUtility.ExtractStackTrace()}");
     }
 }

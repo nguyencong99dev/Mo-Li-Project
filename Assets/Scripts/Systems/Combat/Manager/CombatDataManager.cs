@@ -4,48 +4,48 @@ using UnityEngine;
 
 public class CombatDataManager : MonoBehaviour
 {
-    [SerializeField] CombatInventory CombatInventory;
-    [SerializeField] CombatParty CombatPlayerParty;
-    [SerializeField] CombatParty CombatEnemyParty;
-    public List<CombatSlotMonster> PlayerParty = new();
-    public List<CombatSlotMonster> EnemyParty = new();
+    [HideInInspector]
+    public List<CombatSlotMonster> SlotPlayerParty = new();
+    [HideInInspector]
+    public List<CombatSlotMonster> SlotEnemyParty = new();
+    [HideInInspector]
     public List<CombatSlotMonster> TurnOrder = new();
-    async void Awake()
+    [HideInInspector]
+    public List<ItemData> Inventory = new();
+    void OnEnable()
     {
         EventBus<SPlayerParty>.Subscribe(InitPlayerParty);
         EventBus<SEncounterMonster>.Subscribe(InitEnemyParty);
-        EventBus<SInventory>.Subscribe(CombatInventory.InitInventoryItem);
-        TurnOrder = ArrangeTurn();
+        EventBus<SInventory>.Subscribe(InitInventory);
     }
-    void OnDestroy()
+    void OnDisable()
     {
         EventBus<SPlayerParty>.Unsubscribe(InitPlayerParty);
         EventBus<SEncounterMonster>.Unsubscribe(InitEnemyParty);
-        EventBus<SInventory>.Unsubscribe(CombatInventory.InitInventoryItem);
+        EventBus<SInventory>.Unsubscribe(InitInventory);
     }
     public void InitPlayerParty(SPlayerParty data)
     {
-        PlayerParty.Clear();
-        PlayerParty = CombatPlayerParty.InitParty(data.Party, true);
+        SlotPlayerParty.Clear();
+        foreach (var monster in data.Party)
+        {
+            CombatSlotMonster monsterSlot = new(monster,true);
+            SlotPlayerParty.Add(monsterSlot);
+        }
+        TurnOrder.Add(SlotPlayerParty[0]);
     }
     public void InitEnemyParty(SEncounterMonster data)
     {
-        EnemyParty.Clear();
-        EnemyParty = CombatEnemyParty.InitParty(data.Party, false);
-    }
-    public List<CombatSlotMonster> ArrangeTurn()
-    {
-        List<CombatSlotMonster> allMonsters = new()
+        SlotEnemyParty.Clear();
+        foreach (var monster in data.Party)
         {
-            PlayerParty[0],
-            EnemyParty[0]
-        };
-        
-        // Change this to less complex logic for turn order, this is just a placeholder
-        List<CombatSlotMonster> turnOrder = allMonsters
-            .OrderBy(m => m.GetMonsterSpeed())
-            .ToList();
-
-        return turnOrder;
+            CombatSlotMonster monsterSlot = new(monster);
+            SlotEnemyParty.Add(monsterSlot);
+        }
+        TurnOrder.Add(SlotEnemyParty[0]);
+    }
+    public void InitInventory(SInventory data)
+    {
+        Inventory = data.Inventory;
     }
 }

@@ -17,7 +17,7 @@ MonoBehaviour:
   Image: {fileID: 3079554429613082411, guid: 509cbe1367816bd4ab6e04d0228986f6, type: 3}
   mpCost: 40
   skillType: 0
-  targetType: 0
+  targetType: 2
   AnimationClip: {fileID: 7400000, guid: 6b2187d850b9d5d47a30904c244405c2, type: 2}
   _effects:
   - rid: 8448105973971943885
@@ -34,7 +34,7 @@ MonoBehaviour:
     - rid: 8448105973971943886
       type: {class: DamagePayload, ns: , asm: Assembly-CSharp}
       data:
-        damage: 100
+        damage: 40
     - rid: 8448105973971943887
       type: {class: EffectContext, ns: , asm: Assembly-CSharp}
       data:

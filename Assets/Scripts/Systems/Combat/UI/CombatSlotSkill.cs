@@ -11,7 +11,6 @@ public class CombatSlotSkill : MonoBehaviour
     public SOSkill SkillData { get; private set; }
     public void SetSkillValue(SOSkill skillId)
     {
-
         if (skillId == null) return;
         SkillIcon.sprite = skillId.Image;
         SkillData = skillId;

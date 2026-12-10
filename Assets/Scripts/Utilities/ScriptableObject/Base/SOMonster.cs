@@ -12,6 +12,18 @@ public class SOMonster : ScriptableObject
     public int HPPerLV;
     public int MPPerLV;
     public int SpeedPerLV;
+    public float ExpAward;
+    public float GoldAward;
+    public List<MonsterDropData> ItemDropTable; 
     public List<SOSkill> Skills = new();
-    public AnimatorOverrideController AnimatorOverrideRef;
+    public RuntimeAnimatorController RuntimeAnimator;
+}
+[System.Serializable]
+public class MonsterDropData
+{
+    public SOItem item;
+    [Range(0f, 1f)]
+    public float dropRate;
+    public int minAmount;
+    public int maxAmount;
 }

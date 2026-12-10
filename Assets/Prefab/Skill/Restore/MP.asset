@@ -16,7 +16,7 @@ MonoBehaviour:
   Name: MP
   Image: {fileID: -8669341311543686296, guid: c6fa1838665e0434ba86b898aa35346b, type: 3}
   mpCost: 0
-  skillType: 0
+  skillType: 1
   targetType: 1
   AnimationClip: {fileID: 7400000, guid: 1e20efbe2c211da4bac23a0cf933d322, type: 2}
   _effects:

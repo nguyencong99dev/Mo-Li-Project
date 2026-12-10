@@ -10,6 +10,7 @@ public class SOEffect : ScriptableObject
     public string EffectName;
     public EffectType type;
     public Sprite Image;
+    public bool CanAddEffect;
     [TextArea] public string description;
     public AnimationClip AnimationClip;
 }

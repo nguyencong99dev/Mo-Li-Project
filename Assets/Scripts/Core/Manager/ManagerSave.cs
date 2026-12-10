@@ -63,7 +63,7 @@ public class ManagerSave : MonoBehaviour
         SaveData _data = playerSaveData.TryGetValue(slot, out var save) ? save : null;
         if (_data != null)
         {
-            SSaveData sSaveData = new SSaveData{saveData = _data};
+            SSaveData sSaveData = new(){saveData = _data};
             EventBus<SSaveData>.Publish(sSaveData);
             foreach (var _save in _saveables)
             {

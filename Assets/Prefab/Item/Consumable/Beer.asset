@@ -9,9 +9,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4dde7f882b5248745b63c36a32ce489c, type: 3}
+  m_Script: {fileID: 11500000, guid: 5fb658cc220444f458cc37aa327fa115, type: 3}
   m_Name: Beer
-  m_EditorClassIdentifier: Assembly-CSharp::Consumables
+  m_EditorClassIdentifier: Assembly-CSharp::SOItem
   itemId: item_consume_beer
   itemName: Beer
   description: 
@@ -25,6 +25,19 @@ MonoBehaviour:
   sellPrice: 0
   isTradeable: 0
   usableIn: -1
-  targetType: 0
+  targetType: 1
   _effects:
-  - {fileID: 11400000, guid: c19b075a9817a8a4fa5ae44ae7f51bca, type: 2}
+  - rid: 5624627811064479979
+  references:
+    version: 2
+    RefIds:
+    - rid: 5624627811064479979
+      type: {class: EffectContext, ns: , asm: Assembly-CSharp}
+      data:
+        Effect: {fileID: 11400000, guid: 57c020b2ba8fc1f4699b256219ffd003, type: 2}
+        payload:
+          rid: 5624627811064479980
+    - rid: 5624627811064479980
+      type: {class: RestorePayload, ns: , asm: Assembly-CSharp}
+      data:
+        amount: 20

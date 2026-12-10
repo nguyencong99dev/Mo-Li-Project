@@ -1,38 +1,41 @@
-using System.Collections;
-using System.Collections.Generic;
-using System.Threading;
-using System.Threading.Tasks;
-using TMPro;
 
+using System.Threading.Tasks;
 using UnityEngine;
 using UnityEngine.UI;
+using System.Collections;
 
 public class CombatUIManager : MonoBehaviour
 {
-    public static CombatUIManager Instance { get; private set; }
-
-    [SerializeField] CombatPanelSkill CombatPanelSkill;
-    [SerializeField] GameObject NotificationPanel;
-    [SerializeField] private int poolSize = 10;
-    [SerializeField] private Transform canvasVFX;
-    [SerializeField] private Transform canvasText;
-    [SerializeField] private FloatingText prefabText;
-    [SerializeField] private FloatingVFX prefabVFX;
-    
-    private GenericObjectPool<FloatingText> _poolText;
-    private GenericObjectPool<FloatingVFX> _poolVFX;
-    void Awake()
+    [SerializeField] CombatDataManager DataManager;
+    [SerializeField] CombatPanelSkill PanelSkill;
+    [SerializeField] CombatPanelInventory PanelInventory;
+    [SerializeField] CombatPanelParty PanelPlayerParty;
+    [SerializeField] CombatPanelMonster PlayerSlot;
+    [SerializeField] CombatPanelMonster EnemySlot;
+    [SerializeField] CombatResultHUD NotificationPanel;
+    [SerializeField] Button AttackBtn;
+    [SerializeField] Button PartyBtn;
+    [SerializeField] Button ItemBtn;
+    [SerializeField] Button FleeBtn;
+    [SerializeField] GameObject ButtonPanel;
+    private void Awake()
     {
-        if (Instance == null)
+        AttackBtn.onClick.AddListener(HandleAttackButton);
+        ItemBtn.onClick.AddListener(HandleItemButton);
+        PartyBtn.onClick.AddListener(HandlePartyButton);
+        foreach (var monster in DataManager.TurnOrder)
         {
-            Instance = this;
+            if (monster.IsPlayerMonster) PlayerSlot.InitParty(monster);
+            else EnemySlot.InitParty(monster);
         }
-        else
+        foreach (var enemyMonster in DataManager.SlotEnemyParty)
         {
-            return;
+            enemyMonster.OnMonsterSwitch += HandleSwitchMonster;
         }
-        _poolText = new GenericObjectPool<FloatingText>(prefabText, canvasText.transform, poolSize);
-        _poolVFX = new GenericObjectPool<FloatingVFX>(prefabVFX, canvasVFX.transform, poolSize);
+        foreach (var partyMonster in DataManager.SlotPlayerParty)
+        {
+            partyMonster.OnMonsterSwitch += HandleSwitchMonster;
+        }
     }
     private void OnEnable()
     {
@@ -44,40 +47,58 @@ public class CombatUIManager : MonoBehaviour
     }
     private async void HandleCombatState(SCombatState e)
     {
-        NotificationPanel.SetActive(true);
-        NotificationPanel.GetComponentInChildren<TextMeshProUGUI>().text = e.Notification;
+        ButtonPanel.SetActive(false);
+        if (e.State == BattleState.ExecuteAction) return;
+        NotificationPanel.gameObject.SetActive(true);
+        if (e.State == BattleState.BattleEnd)
+        {
+            NotificationPanel.HandleEndBattle(DataManager.SlotPlayerParty, PlayerSlot.CombatMonster, e);
+            return;
+        }
+        else NotificationPanel.CheckStateHUD(e.State);
         await Task.Delay(2000);
-        NotificationPanel.SetActive(false);
-        if (e.Actor == null) return;
-        List<SOSkill> _skill = e.Actor.GetMonsterSkill();
-        CombatPanelSkill.InitSkill(_skill, e.State == BattleState.PlayerTurn);
+        NotificationPanel.gameObject.SetActive(false);
+        if (e.State != BattleState.PlayerTurn) return;
+        ButtonPanel.SetActive(true);
+        if (PlayerSlot.CombatMonster.Status == MonsterStatus.Dead) AttackBtn.interactable = false;
     }
-    public async Task PlayAsyncVFX(AnimationClip vfx, Transform target)
+
+    private async void HandleSwitchMonster(CombatSlotMonster e)
     {
-        FloatingVFX fv = _poolVFX.Get();
-        fv.transform.position = target.position;
-        try
+        if (e.IsPlayerMonster)
         {
-            fv.Setup(vfx);
-            await fv.WaitForHitFrame();   // chờ theo thời lượng thật
+            AttackBtn.interactable = true;
+            PanelPlayerParty.gameObject.SetActive(false);
+            PlayerSlot.InitParty(e);
         }
-        finally
+        else
         {
-            _poolVFX.Release(fv);   // luôn trả về pool, kể cả khi bị hủy/lỗi
+            EnemySlot.InitParty(e);
         }
     }
-    public async Task PlayAsyncDialogue(string dialogue, Transform target)
+    private void HandleAttackButton()
     {
-        FloatingText ft = _poolText.Get();
-        ft.transform.position = target.position;
-        try
-        {
-            ft.Setup(dialogue);
-            await ft.WaitForHitFrame();   // chờ theo thời lượng thật
-        }
-        finally
-        {
-            _poolText.Release(ft);   // luôn trả về pool, kể cả khi bị hủy/lỗi
-        }
+        PanelSkill.InitSkill(PlayerSlot.CombatMonster.GetMonsterSkill(), true);
+        PanelSkill.gameObject.SetActive(true);
+        ButtonPanel.SetActive(false);
+    }
+    private void HandleItemButton()
+    {
+        PanelInventory.InitInventoryItem(DataManager.Inventory);
+        PanelInventory.gameObject.SetActive(true);
+        ButtonPanel.SetActive(false);
+    }
+    private void HandlePartyButton()
+    {
+        
+        PanelPlayerParty.InitMonster(DataManager.SlotPlayerParty, PlayerSlot.CombatMonster, true);
+        PanelPlayerParty.gameObject.SetActive(true);
+        ButtonPanel.SetActive(false);
+    }
+    private void OnDestroy()
+    {
+        AttackBtn.onClick.RemoveListener(HandleAttackButton);
+        ItemBtn.onClick.RemoveListener(HandleItemButton);
+        PartyBtn.onClick.RemoveListener(HandleItemButton);
     }
 }

@@ -1,0 +1,471 @@
+fileFormatVersion: 2
+guid: 782f2111e0e4b9046850c7f558c7daef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8634179543759725024
+    second: Metal Buttons Text_0
+  - first:
+      213: 3964084677576489176
+    second: Metal Buttons Text_1
+  - first:
+      213: -4298298081584273290
+    second: Metal Buttons Text_2
+  - first:
+      213: 3878469411908079600
+    second: Metal Buttons Text_3
+  - first:
+      213: 9099975529727689453
+    second: Metal Buttons Text_4
+  - first:
+      213: -1156562287708981570
+    second: Metal Buttons Text_5
+  - first:
+      213: 677765581113008310
+    second: Metal Buttons Text_6
+  - first:
+      213: -7302708889048291014
+    second: Metal Buttons Text_7
+  - first:
+      213: -7868114989419488019
+    second: Metal Buttons Text_8
+  - first:
+      213: 7002610573400471114
+    second: Metal Buttons Text_9
+  - first:
+      213: -2534325675473425963
+    second: Metal Buttons Text_10
+  - first:
+      213: 6144545544527408699
+    second: Metal Buttons Text_11
+  - first:
+      213: 8579555958023774526
+    second: Metal Buttons Text_12
+  - first:
+      213: 3244168991486395155
+    second: Metal Buttons Text_13
+  - first:
+      213: -4148501009615490896
+    second: Metal Buttons Text_14
+  - first:
+      213: -3130651663023754409
+    second: Metal Buttons Text_15
+  - first:
+      213: -1229597216148208174
+    second: Metal Buttons Text_16
+  - first:
+      213: 583460383339109215
+    second: Metal Buttons Text_17
+  - first:
+      213: -3302172729273538851
+    second: Metal Buttons Text_18
+  - first:
+      213: -7947996449015124925
+    second: Metal Buttons Text_19
+  - first:
+      213: 100824934216838469
+    second: Metal Buttons Text_20
+  - first:
+      213: -4682438736116204388
+    second: Metal Buttons Text_21
+  - first:
+      213: -7120005683182584005
+    second: Metal Buttons Text_22
+  - first:
+      213: 7321753683866350130
+    second: Metal Buttons Text_23
+  - first:
+      213: 2588152821947048832
+    second: Metal Buttons Text_24
+  - first:
+      213: -5422475896180881926
+    second: Metal Buttons Text_25
+  - first:
+      213: 5404075294034249834
+    second: Metal Buttons Text_26
+  - first:
+      213: -4533362988382422054
+    second: Metal Buttons Text_27
+  - first:
+      213: -3093509550874031362
+    second: Metal Buttons Text_28
+  - first:
+      213: 3606876705670362889
+    second: Metal Buttons Text_29
+  - first:
+      213: 3924868703231831370
+    second: Metal Buttons Text_30
+  - first:
+      213: -9209969489940334004
+    second: Metal Buttons Text_31
+  - first:
+      213: -516518373250736013
+    second: Metal Buttons Text_32
+  - first:
+      213: -2410984293421614461
+    second: Metal Buttons Text_33
+  - first:
+      213: 8856503954354263227
+    second: Metal Buttons Text_34
+  - first:
+      213: 3088887204407761217
+    second: Metal Buttons Text_35
+  - first:
+      213: -1215037940482840525
+    second: Metal Buttons Text_36
+  - first:
+      213: -841710471723631933
+    second: Metal Buttons Text_37
+  - first:
+      213: -6754329100070312667
+    second: Metal Buttons Text_38
+  - first:
+      213: -9009964430130225234
+    second: Metal Buttons Text_39
+  - first:
+      213: -5586891009251476680
+    second: Metal Buttons Text_40
+  - first:
+      213: -5749296047859250597
+    second: Metal Buttons Text_41
+  - first:
+      213: -3513869039126247149
+    second: Metal Buttons Text_42
+  - first:
+      213: -3395706053272944235
+    second: Metal Buttons Text_43
+  - first:
+      213: 198554167881806331
+    second: Metal Buttons Text_44
+  - first:
+      213: 514991570692336300
+    second: Metal Buttons Text_45
+  - first:
+      213: 8003463698898669086
+    second: Metal Buttons Text_46
+  - first:
+      213: 5343445510108102093
+    second: Metal Buttons Text_47
+  - first:
+      213: -5424975844675808241
+    second: Metal Buttons Text_48
+  - first:
+      213: 2101546671800341083
+    second: Metal Buttons Text_49
+  - first:
+      213: 385897889743992729
+    second: Metal Buttons Text_50
+  - first:
+      213: -6898472539362373326
+    second: Metal Buttons Text_51
+  - first:
+      213: 3016420579576202876
+    second: Metal Buttons Text_52
+  - first:
+      213: 2005661476030930843
+    second: Metal Buttons Text_53
+  - first:
+      213: 8690652814288918722
+    second: Metal Buttons Text_54
+  - first:
+      213: 5746157343898488043
+    second: Metal Buttons Text_55
+  - first:
+      213: -7568224272049422452
+    second: Metal Buttons Text_56
+  - first:
+      213: -5403592709031229850
+    second: Metal Buttons Text_57
+  - first:
+      213: 2756529420404864160
+    second: Metal Buttons Text_58
+  - first:
+      213: -5274893833070060051
+    second: Metal Buttons Text_59
+  - first:
+      213: 5871227629548324462
+    second: Metal Buttons Text_60
+  - first:
+      213: 5921998637748013708
+    second: Metal Buttons Text_61
+  - first:
+      213: 9051315562241662988
+    second: Metal Buttons Text_62
+  - first:
+      213: -6080980143091282963
+    second: Metal Buttons Text_63
+  - first:
+      213: -1961699361319665831
+    second: Metal Buttons Text_64
+  - first:
+      213: -6341150687651452623
+    second: Metal Buttons Text_65
+  - first:
+      213: 5378098748688735987
+    second: Metal Buttons Text_66
+  - first:
+      213: 1529467338274349183
+    second: Metal Buttons Text_67
+  - first:
+      213: -1170634435721206714
+    second: Metal Buttons Text_68
+  - first:
+      213: 7985400002597578035
+    second: Metal Buttons Text_69
+  - first:
+      213: 6206664987299725629
+    second: Metal Buttons Text_70
+  - first:
+      213: 8565621472496696987
+    second: Metal Buttons Text_71
+  - first:
+      213: -1674080738072025067
+    second: Metal Buttons Text_72
+  - first:
+      213: 5621380491165049378
+    second: Metal Buttons Text_73
+  - first:
+      213: 3757249875801138914
+    second: Metal Buttons Text_74
+  - first:
+      213: -7912179960354440788
+    second: Metal Buttons Text_75
+  - first:
+      213: -6346029057466231865
+    second: Metal Buttons Text_76
+  - first:
+      213: 7890982290790367152
+    second: Metal Buttons Text_77
+  - first:
+      213: 5838966056069713812
+    second: Metal Buttons Text_78
+  - first:
+      213: -8765045965523101477
+    second: Metal Buttons Text_79
+  - first:
+      213: 3833447955676015286
+    second: Metal Buttons Text_80
+  - first:
+      213: -5824883182716751706
+    second: Metal Buttons Text_81
+  - first:
+      213: -5580962989997991663
+    second: Metal Buttons Text_82
+  - first:
+      213: -492719582450069485
+    second: Metal Buttons Text_83
+  - first:
+      213: -6260204871632254574
+    second: Metal Buttons Text_84
+  - first:
+      213: -7075647862247431108
+    second: Metal Buttons Text_85
+  - first:
+      213: -6740498849492713547
+    second: Metal Buttons Text_86
+  - first:
+      213: -4067961466009212516
+    second: Metal Buttons Text_87
+  - first:
+      213: 3287966884308646745
+    second: Metal Buttons Text_88
+  - first:
+      213: 5518274535743430727
+    second: Metal Buttons Text_89
+  - first:
+      213: -3781688537937532683
+    second: Metal Buttons Text_90
+  - first:
+      213: -8623255536724442802
+    second: Metal Buttons Text_91
+  - first:
+      213: 5211036490236745142
+    second: Metal Buttons Text_92
+  - first:
+      213: -4323752322446284463
+    second: Metal Buttons Text_93
+  - first:
+      213: 2500378674425453965
+    second: Metal Buttons Text_94
+  - first:
+      213: 1995241670130010458
+    second: Metal Buttons Text_95
+  - first:
+      213: 3485190642967026475
+    second: Metal Buttons Text_96
+  - first:
+      213: 86844589353981416
+    second: Metal Buttons Text_97
+  - first:
+      213: -4116633072805824302
+    second: Metal Buttons Text_98
+  - first:
+      213: 513856953181585993
+    second: Metal Buttons Text_99
+  - first:
+      213: 2697686447013845346
+    second: Metal Buttons Text_100
+  - first:
+      213: -3270978093229603488
+    second: Metal Buttons Text_101
+  - first:
+      213: -8791050985467808879
+    second: Metal Buttons Text_102
+  - first:
+      213: -6374864992767683440
+    second: Metal Buttons Text_103
+  - first:
+      213: 293386017615094614
+    second: Metal Buttons Text_104
+  - first:
+      213: -6511099840329357276
+    second: Metal Buttons Text_105
+  - first:
+      213: 6256184134565240954
+    second: Metal Buttons Text_106
+  - first:
+      213: -3915056635334212343
+    second: Metal Buttons Text_107
+  - first:
+      213: 5496954727300871367
+    second: Metal Buttons Text_108
+  - first:
+      213: 7946719159350945725
+    second: Metal Buttons Text_109
+  - first:
+      213: -797985138508334929
+    second: Metal Buttons Text_110
+  - first:
+      213: -1968933391460220368
+    second: Metal Buttons Text_111
+  - first:
+      213: 7447957195599191363
+    second: Metal Buttons Text_112
+  - first:
+      213: -4203525099173310
+    second: Metal Buttons Text_113
+  - first:
+      213: 8766410895372500706
+    second: Metal Buttons Text_114
+  - first:
+      213: 6340424574673944566
+    second: Metal Buttons Text_115
+  - first:
+      213: -2724975082071543176
+    second: Metal Buttons Text_116
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: def52148be4f3074d839546f6040e6ca
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":768.0,"y":416.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Metal Buttons Text_0: 8634179543759725024
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

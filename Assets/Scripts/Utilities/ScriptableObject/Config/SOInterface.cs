@@ -11,10 +11,8 @@ public interface IConsumable<T> where T : EffectContext
 [Serializable]
 public abstract class EffectPayload
 {
-    public abstract bool CanApply(ICombatMonster a, ICombatMonster t);
-    public abstract bool Roll(ICombatMonster a, ICombatMonster t);
-    public abstract void Apply(ICombatMonster a, ICombatMonster t);
-    
+    public abstract bool CanApply(CombatSlotMonster a, CombatSlotMonster t);
+    public abstract void Apply(CombatSlotMonster a, CombatSlotMonster t);
 }
 
 [Serializable]

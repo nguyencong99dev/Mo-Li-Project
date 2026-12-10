@@ -29,7 +29,7 @@ Transform:
   m_GameObject: {fileID: 6750265143171717503}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.5, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -131,7 +131,7 @@ TextMesh:
   m_GameObject: {fileID: 6750265143171717503}
   m_Text: 123
   m_OffsetZ: 1
-  m_CharacterSize: 0.4
+  m_CharacterSize: 0.2
   m_LineSpacing: 1
   m_Anchor: 0
   m_Alignment: 0
