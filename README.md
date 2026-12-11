@@ -4,7 +4,7 @@
 
 **Status:** In active development · **Developer:** Solo · **Started:** 02/2026
 
-[gamedemo.webm](https://github.com/user-attachments/assets/938b0c97-4d84-451c-b65b-c0df8b93d942)
+https://github.com/user-attachments/assets/9b55bf36-096c-40d1-bce9-0bcc075b2d9c
 
 ## Highlights
 
